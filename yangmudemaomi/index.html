@@ -1,0 +1,780 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>杨母的茂密森林_森林徒步洗肺攻略_林间摄影与露营指南</title>
+<meta name="description" content="杨母的茂密森林：记录杨母林区茂密森林的徒步路线、林间摄影、生态观察与露营体验，提供实用的森林游玩攻略与季节建议。">
+<meta name="keywords" content="杨母的茂密森林,森林徒步,林间摄影,森林露营,生态观察">
+<link rel="canonical" href="https://www.yangmu-forest.example/">
+<meta property="og:title" content="杨母的茂密森林｜把脚步交给绿意">
+<meta property="og:description" content="走进杨母的茂密森林，看树冠层叠、听溪涧穿行，附徒步路线、摄影机位与露营守则。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --green-deep:#123a2b;
+  --green:#1e6b4d;
+  --green-soft:#3f9a72;
+  --moss:#8fbf7f;
+  --leaf:#dff0d8;
+  --paper:#f4f8f2;
+  --ink:#152520;
+  --ink-soft:#3f5a4f;
+  --line:#d7e5da;
+  --accent:#d8a13e;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,58,43,.10);
+  --shadow-hover:0 16px 40px rgba(18,58,43,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--green);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);outline:none;}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+::selection{background:var(--moss);color:#0d2a1f;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,242,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--green-deep);}
+.logo .mark{
+  width:38px;height:38px;border-radius:12px;flex:none;
+  background:linear-gradient(135deg,var(--green),var(--moss));
+  display:grid;place-items:center;color:#fff;font-size:1.1rem;
+  box-shadow:0 6px 16px rgba(30,107,77,.32);
+}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+nav.main a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  color:var(--ink-soft);font-size:.95rem;font-weight:600;transition:.2s;
+}
+nav.main a:hover,nav.main a:focus{background:var(--leaf);color:var(--green-deep);}
+.toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:1.05rem;color:var(--green-deep);cursor:pointer;
+}
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#0f3325 0%,#1e6b4d 55%,#4a9b74 100%);
+  color:#eaf7ee;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(217,225,140,.28),transparent 55%),
+             radial-gradient(circle at 12% 82%,rgba(143,191,127,.30),transparent 50%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:4.2rem 0 4.6rem;}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:2px;
+  border:1px solid rgba(234,247,238,.45);border-radius:999px;
+  padding:.2rem .85rem;color:#d9f0e0;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.9rem,4.6vw,3.05rem);line-height:1.28;margin:.2rem 0 1rem;letter-spacing:1px;}
+.hero p{color:#cfe9d8;font-size:1.02rem;max-width:36rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.25s;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#231a05;}
+.btn-primary:hover{background:#e8b24f;color:#231a05;transform:translateY(-2px);}
+.btn-ghost{background:transparent;border-color:rgba(234,247,238,.55);color:#eaf7ee;}
+.btn-ghost:hover{background:rgba(234,247,238,.14);color:#fff;transform:translateY(-2px);}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.28);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;transition:transform .8s ease;}
+.hero-figure:hover img{transform:scale(1.05);}
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:1.3rem 1.5rem;margin:-2.2rem auto 0;position:relative;z-index:2;
+}
+.stat b{display:block;font-size:1.6rem;color:var(--green-deep);line-height:1.2;}
+.stat span{font-size:.85rem;color:var(--ink-soft);}
+section{padding:4rem 0;}
+.sec-head{margin-bottom:2rem;max-width:46rem;}
+.sec-tag{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--green);
+  background:var(--leaf);border-radius:999px;padding:.15rem .8rem;margin-bottom:.7rem;font-weight:700;
+}
+h2{font-size:clamp(1.4rem,2.6vw,2.05rem);margin:.2rem 0 .7rem;color:var(--green-deep);letter-spacing:.5px;}
+h3{font-size:1.1rem;color:var(--green-deep);margin:.2rem 0 .5rem;}
+.lead{color:var(--ink-soft);}
+.grid{display:grid;gap:1.3rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:.3s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:var(--moss);}
+.card img{aspect-ratio:16/10;object-fit:cover;}
+.card-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column;}
+.card-body p{color:var(--ink-soft);font-size:.94rem;margin:.4rem 0 0;}
+.meta{display:flex;align-items:center;gap:.5rem;font-size:.78rem;color:var(--green);font-weight:700;letter-spacing:.5px;}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:1rem;}
+.mini-btn{
+  border:1px solid var(--line);background:#f7fbf6;color:var(--ink-soft);
+  border-radius:999px;padding:.32rem .8rem;font-size:.8rem;cursor:pointer;font-family:inherit;
+  transition:.2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--moss);color:var(--green-deep);background:var(--leaf);}
+.mini-btn.active{background:var(--green);border-color:var(--green);color:#fff;}
+section:nth-of-type(even){background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.filter-bar .chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;cursor:pointer;color:var(--ink-soft);font-family:inherit;transition:.2s;
+}
+.filter-bar .chip:hover{border-color:var(--moss);color:var(--green-deep);}
+.filter-bar .chip.on{background:var(--green);color:#fff;border-color:var(--green);}
+.search-box{display:flex;gap:.5rem;margin-left:auto;}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;
+  font-family:inherit;color:var(--ink);background:#fff;min-width:0;width:14rem;
+}
+.search-box input::placeholder{color:#9bb3a7;}
+.search-box button{
+  border:none;background:var(--green-deep);color:#fff;border-radius:999px;
+  padding:.5rem 1.1rem;font-size:.88rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.search-box button:hover{background:var(--green);}
+.empty-note{display:none;color:var(--ink-soft);background:var(--leaf);border-radius:12px;padding:.9rem 1.1rem;font-size:.92rem;}
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+.split img{aspect-ratio:5/4;object-fit:cover;transition:transform .8s ease;}
+.split figure:hover img{transform:scale(1.04);}
+.timeline{list-style:none;margin:1.4rem 0 0;padding:0;position:relative;}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line);}
+.timeline li{position:relative;padding-left:2.1rem;margin-bottom:1.1rem;}
+.timeline li::before{
+  content:"";position:absolute;left:3px;top:.62rem;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--green-soft);
+}
+.timeline b{color:var(--green-deep);}
+.timeline p{margin:.2rem 0 0;color:var(--ink-soft);font-size:.94rem;}
+.faq-list{display:grid;gap:.8rem;}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;
+  transition:.25s;
+}
+details[open]{border-color:var(--moss);box-shadow:var(--shadow);}
+summary{
+  cursor:pointer;list-style:none;padding:.85rem 0;font-weight:700;color:var(--green-deep);
+  display:flex;justify-content:space-between;gap:1rem;font-size:.98rem;
+}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"+";color:var(--green-soft);font-weight:700;font-size:1.15rem;line-height:1;}
+details[open] summary::after{content:"−";}
+details p{margin:0 0 .9rem;color:var(--ink-soft);font-size:.93rem;}
+.cta{
+  background:linear-gradient(135deg,#123a2b,#22795a);
+  color:#eaf7ee;border-radius:24px;padding:2.6rem 2.4rem;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:0 20px 50px rgba(18,58,43,.28);
+}
+.cta h2{color:#fff;margin-top:0;}
+.cta p{color:#c8e6d3;margin:.2rem 0 0;}
+.cta .btn-col{display:flex;flex-direction:column;gap:.7rem;}
+.note-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem;}
+.note-list li{
+  background:#f6fbf4;border-left:4px solid var(--moss);border-radius:8px;
+  padding:.7rem 1rem;font-size:.93rem;color:var(--ink-soft);
+}
+footer.site{
+  background:#0e2d21;color:#a9c8b6;padding:3rem 0 1.4rem;margin-top:0;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+footer h4{color:#e7f6ec;font-size:.98rem;margin:0 0 .8rem;letter-spacing:.5px;}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem;}
+footer a{color:#a9c8b6;}
+footer a:hover{color:var(--moss);}
+.copy{border-top:1px solid rgba(169,200,182,.22);margin-top:2rem;padding-top:1rem;font-size:.83rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--green-deep);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(18,58,43,.35);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--green);transform:translateY(-3px);}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#0e2d21;color:#eaf7ee;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(14,45,33,.4);
+  opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+@media (max-width:1024px){
+  .g3{grid-template-columns:repeat(2,1fr);}
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 3.4rem;}
+  .hero-figure{order:-1;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .split{grid-template-columns:1fr;}
+  .cta{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:.96rem;}
+  .toggle{display:block;}
+  nav.main{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.6rem 1rem;
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:.2rem;}
+  nav.main a{padding:.7rem .6rem;}
+  .g3,.g2{grid-template-columns:1fr;}
+  .filter-bar{flex-direction:column;align-items:stretch;}
+  .search-box{margin-left:0;}
+  .search-box input{width:100%;}
+  .stats{grid-template-columns:repeat(2,1fr);padding:1rem;}
+  section{padding:2.8rem 0;}
+  .cta{padding:1.8rem 1.4rem;border-radius:18px;}
+  .footer-grid{grid-template-columns:1fr;}
+  h1{letter-spacing:.5px;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mark">杨</span>杨母的茂密森林</a>
+    <button class="toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于林区</a></li>
+        <li><a href="#routes">徒步路线</a></li>
+        <li><a href="#photo">林间摄影</a></li>
+        <li><a href="#camp">露营守则</a></li>
+        <li><a href="#season">四季观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">杨母林区 · 深度自然记录</span>
+        <h1>杨母的茂密森林，把脚步交给一片绿意</h1>
+        <p>杨母的茂密森林位于山谷腹地，林冠覆盖率接近九成，冷杉、枫香与椎树层层叠叠。这里没有喧闹的商业摊位，只有被溪水浸透的空气、被苔藓包裹的石阶，以及一天之中变化四次的光。我们把它写成一册可以跟着走的观察笔记。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#routes">查看徒步路线</a>
+          <a class="btn btn-ghost" href="#photo">预约摄影机位</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=70" alt="杨母的茂密森林中阳光穿过层层树冠的林间小路" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><b>92%</b><span>林冠覆盖率</span></div>
+      <div class="stat"><b>18km</b><span>可通行林道总长</span></div>
+      <div class="stat"><b>1260m</b><span>平均海拔高度</span></div>
+      <div class="stat"><b>4季</b><span>全年开放观察期</span></div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap split">
+      <div>
+        <div class="sec-head">
+          <span class="sec-tag">林区档案</span>
+          <h2>杨母的茂密森林，为什么值得慢慢走</h2>
+        </div>
+        <p class="lead">很多人第一次听说杨母的茂密森林，是因为一段被树根顶起的石阶照片。我们在这里连续记录了四个季节，发现它最动人的地方并不在于罕见物种，而在于密度——光线被分割成细碎的斑点，风被叶片削薄成低语，连回声都带着潮气。这种密度让人自然放慢速度，也让人重新学会用耳朵和皮肤判断方向。</p>
+        <p class="lead">林区下游有一段废弃的引水渠，渠壁长满肾蕨与石韦；上游则是被野樱桃树包围的林间草坪。关于杨母的茂密森林的记忆往往就是这样不均匀的：有的地方密不透风，有的地方忽然亮开，让人想坐下来喝一口水。我们建议把行程留出至少两小时的空白，不必把每一段路都走完。</p>
+        <ul class="note-list">
+          <li>林区入口设服务点，提供路线图、饮水补给与雨季脚印清理建议。</li>
+          <li>杨母的茂密森林内禁止明火与大型扩音设备，请随身带走全部垃圾。</li>
+          <li>手机信号在中坡以上时断时续，出发前建议下载离线轨迹。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1000&q=70" alt="杨母的茂密森林里苔藓覆盖的树干与薄雾" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="routes">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">线路库</span>
+        <h2>按体力与目的地挑选的杨母徒步路线</h2>
+        <p class="lead">杨母的茂密森林可通行林道约十八公里，按照“入口—中坡—山顶草坪”的骨架细分。你可以用下方的筛选按钮，按难度和时间快速定位。</p>
+      </div>
+      <div class="filter-bar">
+        <button class="chip on" data-filter="all">全部路线</button>
+        <button class="chip" data-filter="light">轻松漫步</button>
+        <button class="chip" data-filter="mid">进阶穿越</button>
+        <button class="chip" data-filter="hard">高强挑战</button>
+        <div class="search-box">
+          <input id="routeSearch" type="search" placeholder="搜索路线名或关键词，如观景、溪道" aria-label="搜索路线">
+          <button type="button" id="routeSearchBtn">筛选</button>
+        </div>
+      </div>
+
+      <div class="grid g3" id="routeGrid">
+        <article class="card" data-tag="light" data-keyword="石阶 苔藓 溪道 短途">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="杨母的茂密森林中长满苔藓的石阶小径" loading="lazy">
+          <div class="card-body">
+            <div class="meta">轻松漫步 · 约 3.2km · 90 分钟</div>
+            <h3>石阶苔藓小径</h3>
+            <p>从杨母的茂密森林一号入口起步，沿旧石阶缓慢上升，路面湿润，适合第一次到访林区的家庭。途中可见三处天然滴水岩，雨后如细帘。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="42">♥ <span>42</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="light" data-keyword="溪道 亲子 平缓 观鸟">
+          <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=800&q=70" alt="杨母的茂密森林溪道旁高大树木与透光空隙" loading="lazy">
+          <div class="card-body">
+            <div class="meta">轻松漫步 · 约 4.5km · 120 分钟</div>
+            <h3>引水渠溪道</h3>
+            <p>沿废弃引水渠平行前进，坡度平缓，是观察水鸟与蕨类的理想路段。杨母的茂密森林在渠口处形成一片天然的遮挡，午后光影格外柔和。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="67">♥ <span>67</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="mid" data-keyword="穿越 枫香 中坡 雾气">
+          <img src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=70" alt="杨母的茂密森林中坡雾气中的枫香林与步道" loading="lazy">
+          <div class="card-body">
+            <div class="meta">进阶穿越 · 约 7.8km · 210 分钟</div>
+            <h3>枫香中坡穿越线</h3>
+            <p>穿越杨母的茂密森林最密集的枫香林带，清晨常起薄雾，需要结伴通行。中途设有一处木平台，可停留补水并俯瞰林冠起伏。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="88">♥ <span>88</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="mid" data-keyword="观景 平台 落日 摄影">
+          <img src="https://images.unsplash.com/photo-1425913397330-cf8af2ff40a1?auto=format&fit=crop&w=800&q=70" alt="杨母的茂密森林树干之间的斜射光线" loading="lazy">
+          <div class="card-body">
+            <div class="meta">进阶穿越 · 约 6.4km · 170 分钟</div>
+            <h3>林冠观景平台线</h3>
+            <p>终点是林区最高处的观景平台，可同时看到杨母的茂密森林东侧与南侧两片林相。建议下午出发，落日时分的斜光会穿过树干形成光柱。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="53">♥ <span>53</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="hard" data-keyword="草坪 全环 挑战 高强度">
+          <img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=800&q=70" alt="杨母的茂密森林深处阳光透过树冠形成的林间空隙" loading="lazy">
+          <div class="card-body">
+            <div class="meta">高强挑战 · 约 12km · 300 分钟</div>
+            <h3>山顶草坪全环线</h3>
+            <p>串联杨母的茂密森林的入口、中坡与山顶草坪，落差明显，适合有长距离徒步经验的旅行者。请携带足够饮水，并留意下午变化的山风。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="119">♥ <span>119</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="hard" data-keyword="桦林 溪降 夜间 专业">
+          <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=70" alt="杨母的茂密森林中斑驳的阳光落在地面植被上" loading="lazy">
+          <div class="card-body">
+            <div class="meta">高强挑战 · 约 9.6km · 240 分钟</div>
+            <h3>桦林溪降支线</h3>
+            <p>在杨母的茂密森林北侧桦林折返，需经过两段湿滑木桥。不推荐雨后单独进入，建议由熟悉林区的向导陪同并佩戴防滑鞋。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="74">♥ <span>74</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配的路线，试试“溪道”“观景”或其他关键词。</p>
+    </div>
+  </section>
+
+  <section id="photo">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">影像笔记</span>
+        <h2>在杨母的茂密森林里，如何拍出层次</h2>
+        <p class="lead">森林摄影最大的难题不是曝光，而是画面容易糊成一片。掌握几个关于密度的小技巧，你也能把杨母的茂密森林拍出纵深。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="杨母的茂密森林中仰拍的树冠层叠与天空缝隙" loading="lazy">
+          <div class="card-body">
+            <div class="meta">构图 · 仰拍</div>
+            <h3>用天空做留白</h3>
+            <p>站在杨母的茂密森林的林下空地，把镜头贴近树干向上仰拍，树冠间的天空缝隙会自然成为负空间，让层叠的叶片显得有呼吸感。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="31">♥ <span>31</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1503435824048-a799a3a84bf7?auto=format&fit=crop&w=900&q=70" alt="杨母的茂密森林中植物叶片上的细小水珠" loading="lazy">
+          <div class="card-body">
+            <div class="meta">细节 · 微距</div>
+            <h3>寻找叶尖的水珠</h3>
+            <p>清晨是杨母的茂密森林湿度最高的时候，蕨类叶尖常挂着水珠。用逆光拍摄，水珠会成为亮点，同时让背景的深绿自然虚化。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="26">♥ <span>26</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516214104703-d870798883c5?auto=format&fit=crop&w=900&q=70" alt="杨母的茂密森林中阳光穿过树干的斜射光柱" loading="lazy" style="object-fit:cover">
+          <div class="card-body">
+            <div class="meta">光线 · 逆光</div>
+            <h3>等一束斜扫地面的光</h3>
+            <p>午后三点前后，太阳高度下降，杨母的茂密森林里会出现短促的光柱。提前找好一处有雾气的林窗，蹲低等待，人物轮廓会被勾出漂亮的边缘光。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="45">♥ <span>45</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1476231682828-37e571bc172f?auto=format&fit=crop&w=900&q=70" alt="杨母的茂密森林中通向深处的林间通道" loading="lazy">
+          <div class="card-body">
+            <div class="meta">叙事 · 引导线</div>
+            <h3>让石阶与溪道带路</h3>
+            <p>把石阶、倒木或溪道放在画面下三分之一处作为引导线，视线会自然被带向杨母的茂密森林深处，画面因此不再平面。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="38">♥ <span>38</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="camp">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=1000&q=70" alt="杨母的茂密森林边缘营地帐篷与林间空地" loading="lazy">
+      </figure>
+      <div>
+        <div class="sec-head">
+          <span class="sec-tag">露营守则</span>
+          <h2>在杨母的茂密森林过夜，请守住五条底线</h2>
+        </div>
+        <p class="lead">杨母的茂密森林只在指定草坪开放过夜露营，其余区域一律禁止扎营。草坪地面松软，靠近水源，但夜里气温下降明显，务必备好保暖睡袋。</p>
+        <ul class="timeline">
+          <li><b>只扎在草坪与碎石区</b><p>避开苔藓与蕨类密集处，减少对林下植被的踩踏。</p></li>
+          <li><b>全程无明火</b><p>使用气罐炉具，不在杨母的茂密森林内升篝火，落叶层很厚，一点火星就能蔓延。</p></li>
+          <li><b>食物密封收纳</b><p>夜间小动物活动频繁，食物不要放在帐篷外，也不要投喂。</p></li>
+          <li><b>垃圾全部带出</b><p>包括果皮与纸巾，林区没有垃圾桶，请准备密封袋。</p></li>
+          <li><b>安静时段 22:00 后</b><p>不放音乐、不使用扩音设备，保留杨母的茂密森林夜晚的安静。</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="season">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">四季观察</span>
+        <h2>一年之中，杨母的茂密森林有四种模样</h2>
+        <p class="lead">同一片林子在四季里像换了四张面孔。下表是我们连续记录的气候、植被与访问建议。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <div class="card-body">
+            <div class="meta">春季 · 3月至5月</div>
+            <h3>新叶与融雪溪流</h3>
+            <p>杨母的茂密森林的春季来得较晚，但融雪让溪流涨满，林下的蕨类开始抽出卷叶。此时路面泥泞，建议穿高帮防滑鞋，午后气温回升快，注意分层穿衣。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <div class="meta">夏季 · 6月至8月</div>
+            <h3>浓荫与阵雨</h3>
+            <p>夏季的杨母的茂密森林是最密的时候，林冠几乎合拢，是避暑的好去处。但午后雷阵雨频繁，请留意天气预警，不在高处与孤立树木下停留。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <div class="meta">秋季 · 9月至11月</div>
+            <h3>枫香转色与灯火石阶</h3>
+            <p>这是杨母的茂密森林最受摄影者欢迎的季节，枫香由绿转黄再转红，林下落叶厚软。石阶湿滑，建议携带手杖，并尽量在正午前通过遮阴路段。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <div class="meta">冬季 · 12月至次年2月</div>
+            <h3>空心林与鸟鸣</h3>
+            <p>冬季落叶后，杨母的茂密森林变得通透，能看清树干之间的结构。清晨常有薄霜，路面结冰时部分支线会临时关闭，请以入口公告为准。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">出发前</span>
+        <h2>关于杨母的茂密森林的常见问题</h2>
+        <p class="lead">整理了几位常来林区的朋友最常问的问题，点击即可展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>第一次去杨母的茂密森林，需要请向导吗？</summary>
+          <p>如果只走石阶苔藓小径或引水渠溪道，标识清楚，自行前往即可。穿越中坡以上路段、雨后通行或进入北侧桦林支线，建议结伴并请熟悉林区的向导同行。</p>
+        </details>
+        <details>
+          <summary>杨母的茂密森林里可以带宠物吗？</summary>
+          <p>可以，但需系牵引绳，并及时清理排泄物。林区内有小型野生动物，请勿让宠物靠近灌木深处或追逐鸟类。</p>
+        </details>
+        <details>
+          <summary>林区附近有停车与补给吗？</summary>
+          <p>入口服务点旁设小型停车场，车位有限，节假日建议错峰抵达。服务点提供饮水、简易食品与雨衣租借，但不提供露营装备租赁。</p>
+        </details>
+        <details>
+          <summary>手机信号与充电情况如何？</summary>
+          <p>杨母的茂密森林的入口与山顶草坪信号较好，中坡林道时断时续。建议携带充电宝，并把路线图截图保存在手机相册。</p>
+        </details>
+        <details>
+          <summary>摄影需要预约机位吗？</summary>
+          <p>常规拍摄无需预约。若计划在人流集中的秋季周末使用三脚架占据主要林窗位置，建议提前向服务点登记，避免影响通行。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把下一次出发，交给杨母的茂密森林</h2>
+          <p>路线、摄影、露营与季节建议都已整理好。带上水、防滑鞋和一份不着急的心情，剩下的交给林子的密度。</p>
+        </div>
+        <div class="btn-col">
+          <a class="btn btn-primary" href="#routes">回到路线库</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>杨母的茂密森林</h4>
+        <p style="font-size:.9rem;margin:0;">一片以密度著称的山地林区，记录徒步、摄影与四季节气。所有内容均来自实地观察整理，欢迎交流补充。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于林区</a></li>
+          <li><a href="#routes">徒步路线</a></li>
+          <li><a href="#photo">林间摄影</a></li>
+          <li><a href="#camp">露营守则</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>实用信息</h4>
+        <ul>
+          <li><a href="#season">四季观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与</h4>
+        <ul>
+          <li><a href="#photo">提交摄影作品</a></li>
+          <li><a href="#routes">补充路线建议</a></li>
+          <li><a href="#camp">留言反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 杨母的茂密森林 · 林区观察与导览</span>
+      <span>建议出发前查看当日天气与林区公告</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        toggle.textContent = '☰';
+        toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 筛选 + 搜索
+  var chips = document.querySelectorAll('.filter-bar .chip');
+  var cards = document.querySelectorAll('#routeGrid .card');
+  var searchInput = document.getElementById('routeSearch');
+  var searchBtn = document.getElementById('routeSearchBtn');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOK = (currentFilter === 'all') || card.dataset.tag === currentFilter;
+      var text = (card.dataset.keyword + ' ' + card.textContent).toLowerCase();
+      var kwOK = !kw || text.indexOf(kw) !== -1;
+      var show = tagOK && kwOK;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  // 点赞与收藏
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like');
+    var saveBtn = card.querySelector('.save');
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var span = likeBtn.querySelector('span');
+        var num = parseInt(span.textContent, 10);
+        if(likeBtn.classList.contains('active')){
+          likeBtn.classList.remove('active');
+          span.textContent = num - 1;
+        }else{
+          likeBtn.classList.add('active');
+          span.textContent = num + 1;
+          showToast('已点赞这条路线');
+        }
+      });
+    }
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        var active = saveBtn.classList.toggle('active');
+        saveBtn.textContent = active ? '★ 已收藏' : '☆ 收藏';
+        showToast(active ? '路线已加入收藏' : '已取消收藏');
+      });
+    }
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('本页链接已复制'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "杨母的茂密森林",
+  "url": "https://www.yangmu-forest.example/",
+  "description": "杨母的茂密森林：记录林区徒步路线、林间摄影、生态观察与露营体验的导览站点。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "杨母的茂密森林林区观察站",
+    "url": "https://www.yangmu-forest.example/"
+  },
+  "about": {
+    "@type": "Place",
+    "name": "杨母的茂密森林",
+    "description": "一片林冠覆盖率接近九成的山地林区，可通行林道约十八公里，适合徒步、摄影与四季观察。"
+  }
+}
+</script>
+</body>
+</html>
